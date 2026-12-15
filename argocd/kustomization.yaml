@@ -2,7 +2,7 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: argocd
 resources:
-  - github.com/argoproj/argo-cd/manifests/cluster-install?ref=b4accc482028fd529b3e4508ef9f28977b552b50 # tag=v3.6.3
+  - github.com/argoproj/argo-cd/manifests/cluster-install?ref=803c55c4f03d8800ec228b9c24dd302c23df2ec1 # tag=v3.6.7
   - ingress.yaml
   - argo-cd-service-monitor.yaml
   - deploy-key.yaml
