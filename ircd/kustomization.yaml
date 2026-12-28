@@ -13,4 +13,4 @@ configMapGenerator:
   - files/ircd.yaml
 images:
   - name: ghcr.io/ergochat/ergo
-    newTag: v2.19.1@sha256:ef885e44f7fa19101bbbc41baef11dc280dc8107465dccaf6f0860f41b48a682
+    newTag: v2.19.3@sha256:d02ccdb9193428519acbd3a533818b4a7d05d55633212d2d57c6b7237964c080
